@@ -1,20 +1,14 @@
 export const experiences = [
   {
     id: 1,
-    title: 'Software Engineer I',
-    company: "Teton Private Ltd.",
-    duration: "(Jan 2022 - Present)"
+    title: 'Flutter Developer | App Deployment',
+    company: "Pure Logics",
+    duration: "(Sep 2023 – Aug 2025)"
   },
   {
     id: 2,
-    title: "FullStack Developer",
-    company: "Fiverr (freelance)",
-    duration: "(Jun 2021 - Jan 2022)"
-  },
-  {
-    id: 3,
-    title: "Self Employed",
-    company: "Code and build something in everyday.",
-    duration: "(Jan 2018 - Present)"
+    title: "Associate Mobile App Developer",
+    company: "E Networks (Part Time)",
+    duration: "(Nov 2022 – July 2023)"
   }
 ]

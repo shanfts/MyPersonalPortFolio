@@ -2,7 +2,6 @@ import { GoogleTagManager } from "@next/third-parties/google";
 import { Inter } from "next/font/google";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import Footer from "./components/footer";
 import ScrollToTop from "./components/helper/scroll-to-top";
 import Navbar from "./components/navbar";
 import "./css/card.scss";
@@ -10,9 +9,12 @@ import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfolio of Abu Said - Software Developer",
+  title: "Portfolio of Muhammad Zeeshan - Flutter Developer",
   description:
-    "This is the portfolio of Abu Said. I am a full stack developer and a self taught developer. I love to learn new things and I am always open to collaborating with others. I am a quick learner and I am always looking for new challenges.",
+    "Portfolio of Muhammad Zeeshan. I am a professional Flutter developer with expertise in mobile app development, app deployment, and FlutterFlow. I specialize in building cross-platform applications for Android and iOS using Flutter and Dart.",
+  icons: {
+    icon: '/profile.jpeg',
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -25,7 +27,6 @@ export default function RootLayout({ children }) {
           {children}
           <ScrollToTop />
         </main>
-        <Footer />
       </body>
       <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />
     </html>
